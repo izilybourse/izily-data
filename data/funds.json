@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:35:13.433460Z",
+ "generatedAt": "2026-12-21T12:31:11.091973Z",
  "funds": [
   {
    "id": "fundsmith",
@@ -1143,6 +1143,51 @@
      ]
     }
    }
+  },
+  {
+   "id": "comgest",
+   "url": "https://www.comgest.com/fr/fr/particulier/fonds/comgest-growth-europe-opportunities-eur-acc",
+   "aum": "176,9 M€",
+   "nbHoldings": 31,
+   "top10": 48.1,
+   "extra": [
+    [
+     "Valeur liquidative (17/12/2026)",
+     "42,57 €"
+    ],
+    [
+     "Indice de comparaison",
+     "MSCI Europe NR"
+    ],
+    [
+     "Active share",
+     "83,7 %"
+    ],
+    [
+     "Frais courants",
+     "1,60 %"
+    ],
+    [
+     "Frais de gestion",
+     "1,50 %"
+    ],
+    [
+     "ISIN",
+     "IE00B4ZJ4188"
+    ],
+    [
+     "SFDR",
+     "Article 8"
+    ],
+    [
+     "Éligibilité PEA",
+     "Non"
+    ],
+    [
+     "Création du fonds",
+     "07/08/2009"
+    ]
+   ]
   },
   {
    "id": "independance-am",
@@ -9898,6 +9943,16 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "id": "sunny",
+   "aum": "32,3 M€",
+   "nbHoldings": 81,
+   "top10": 31.67,
+   "asOf": "30/11/2026",
+   "report": {
+    "asOf": "novembre 2026"
    }
   },
   {
