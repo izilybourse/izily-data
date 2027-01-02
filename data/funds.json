@@ -1,20 +1,15 @@
 {
- "generatedAt": "2027-01-01T13:22:01.802025Z",
+ "generatedAt": "2027-01-02T11:54:10.573144Z",
  "funds": [
   {
    "id": "fundsmith",
    "url": "https://www.fundsmith.eu/fr/fiche-d-information",
-   "asOf": "30/11/2026",
-   "aum": "4,5 Md€",
-   "nbHoldings": 29,
+   "asOf": "31/12/2026",
+   "aum": "4,6 Md€",
+   "nbHoldings": 28,
    "holdings": [
     {
      "name": "Waters",
-     "ticker": "",
-     "pct": null
-    },
-    {
-     "name": "Amadeus",
      "ticker": "",
      "pct": null
     },
@@ -29,12 +24,17 @@
      "pct": null
     },
     {
+     "name": "Amadeus",
+     "ticker": "",
+     "pct": null
+    },
+    {
      "name": "Church & Dwight",
      "ticker": "",
      "pct": null
     },
     {
-     "name": "Stryker",
+     "name": "Fortinet",
      "ticker": "",
      "pct": null
     },
@@ -44,12 +44,12 @@
      "pct": null
     },
     {
-     "name": "Sage",
+     "name": "Stryker",
      "ticker": "",
      "pct": null
     },
     {
-     "name": "Yum! Brands",
+     "name": "Sage",
      "ticker": "",
      "pct": null
     },
@@ -59,68 +59,64 @@
      "pct": null
     }
    ],
-   "holdingsLabel": "Les 10 participations principales (fiche de 30 novembre 2026 — noms publiés, poids non communiqués)",
+   "holdingsLabel": "Les 10 participations principales (fiche de 31 décembre 2026 — noms publiés, poids non communiqués)",
    "report": {
-    "asOf": "30 novembre 2026",
-    "capMed": "123,6 Md€",
+    "asOf": "31 décembre 2026",
+    "capMed": "146,2 Md€",
     "geo": [
      [
       "États-Unis",
-      78.2
+      78.0
      ],
      [
       "France",
-      7.1
+      7.2
      ],
      [
       "Espagne",
-      6.1
+      5.8
      ],
      [
       "Royaume-Uni",
       4.5
      ],
      [
-      "Pays-Bas",
-      0.6
-     ],
-     [
       "Liquidités",
-      3.5
+      4.6
      ]
     ],
     "sectors": [
      [
       "Soins de santé",
-      18.9
+      18.5
      ],
      [
       "Biens de conso. discrétionnaire",
-      16.6
-     ],
-     [
-      "Produits de consommation courante",
       16.2
      ],
      [
+      "Produits de consommation courante",
+      15.9
+     ],
+     [
       "Technologies de l'information",
-      15.1
+      15.7
      ],
      [
       "Services financiers",
-      12.5
+      12.3
      ],
      [
       "Secteur industriel",
-      12.1
+      11.3
      ],
      [
       "Services de communication",
-      5.1
+      5.6
      ],
      [
       "Liquidités",
-      3.5
+      4.6
      ]
     ],
     "comment": "Nous avons commencé à constituer une nouvelle position dans le Fonds et révélerons le nom de la société lorsque nous aurons atteint la pondération souhaitée. Les cinq principaux contributeurs à la performance du mois ont été Stryker, IDEXX, Amadeus, AppLovin et Yum! Brands. Les cinq principaux détracteurs ont été Veeva Systems, Philip Morris, TSMC, Texas Instruments et Microsoft."
@@ -132,18 +128,18 @@
     "all": {
      "period": "01/11/2011",
      "f": {
-      "cum": "579,6 %",
-      "ann": "13,5 %",
+      "cum": "602,0 %",
+      "ann": "13,7 %",
       "vl": "70,29",
       "from": "2011-10-31",
-      "to": "2026-11-30"
+      "to": "2026-12-31"
      },
      "b": {
-      "cum": "545,4 %",
-      "ann": "13,2 %",
+      "cum": "565,0 %",
+      "ann": "13,3 %",
       "vl": "",
       "from": "2011-10-31",
-      "to": "2026-11-30"
+      "to": "2026-12-31"
      },
      "p": [
       [
@@ -1055,90 +1051,95 @@
        20787,
        679.57,
        645.35
+      ],
+      [
+       20818,
+       702.0,
+       665.01
       ]
      ]
     },
     "y1": {
-     "period": "30/11/2025",
+     "period": "31/12/2025",
      "f": {
-      "cum": "8,4 %",
-      "ann": "8,4 %",
+      "cum": "14,5 %",
+      "ann": "14,5 %",
       "vl": "",
-      "from": "2025-11-30",
-      "to": "2026-11-30"
+      "from": "2025-12-31",
+      "to": "2026-12-31"
      },
      "b": {
-      "cum": "15,5 %",
-      "ann": "15,5 %",
+      "cum": "18,9 %",
+      "ann": "18,9 %",
       "vl": "",
-      "from": "2025-11-30",
-      "to": "2026-11-30"
+      "from": "2025-12-31",
+      "to": "2026-12-31"
      },
      "p": [
       [
-       20422,
+       20453,
        100.0,
        100.0
       ],
       [
-       20453,
-       97.8,
-       100.12
-      ],
-      [
        20484,
-       97.31,
-       100.71
+       99.5,
+       100.59
       ],
       [
        20512,
-       95.75,
-       101.95
+       97.91,
+       101.83
       ],
       [
        20543,
-       87.61,
-       97.0
+       89.59,
+       96.88
       ],
       [
        20573,
-       90.77,
-       105.08
+       92.81,
+       104.95
       ],
       [
        20604,
-       95.76,
-       110.75
+       97.92,
+       110.62
       ],
       [
        20634,
-       96.05,
-       112.32
+       98.21,
+       112.19
       ],
       [
        20665,
-       96.82,
-       111.52
+       98.99,
+       111.39
       ],
       [
        20696,
-       99.04,
-       113.81
+       101.27,
+       113.67
       ],
       [
        20726,
-       98.05,
-       115.93
+       100.26,
+       115.8
       ],
       [
        20757,
-       103.94,
-       116.43
+       106.27,
+       116.29
       ],
       [
        20787,
-       108.41,
-       115.48
+       110.84,
+       115.35
+      ],
+      [
+       20818,
+       114.5,
+       118.86
       ]
      ]
     }
@@ -1674,7 +1675,7 @@
       "vl": "1 894,05",
       "from": "2024-09-30",
       "to": "2026-12-30",
-      "ytd": "0,0 %"
+      "ytd": "0,1 %"
      },
      "p": [
       [
@@ -4510,7 +4511,7 @@
       "vl": "1 894,05",
       "from": "2026-01-02",
       "to": "2026-12-30",
-      "ytd": "0,0 %"
+      "ytd": "0,1 %"
      },
      "p": [
       [
